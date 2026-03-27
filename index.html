@@ -1,0 +1,1244 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Aditya Wagh — Full-Stack Developer & Cloud Engineer. MCA at IMRD Shirpur. AWS Certified.">
+  <title>Naresh Goud — Developer & Builder</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garant:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Outfit:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap"
+    rel="stylesheet">
+
+</head>
+
+<body>
+  <div id="grain"></div>
+  <div id="gridlines"></div>
+
+  <!-- LOADER -->
+  <div id="loader">
+    <div class="l-in">
+      <div class="l-wm">Naresh<em>Goud</em></div>
+      <svg class="l-svg" viewBox="0 0 60 60">
+        <circle cx="30" cy="30" r="24" />
+      </svg>
+      <div class="l-track">
+        <div class="l-bar" id="lbar"></div>
+      </div>
+      <div class="l-pct" id="lpct">0%</div>
+    </div>
+  </div>
+
+  <!-- CURSOR -->
+  <div id="cdot"></div>
+  <div id="cring"></div>
+  <div id="clabel">VIEW</div>
+  <div id="trails"></div>
+  <div id="prog"></div>
+  <div id="cdim"></div><canvas id="c3"></canvas>
+
+  <!-- SIDE DOT NAV -->
+  <div id="sdnav">
+    <div class="sdd cur" data-s="hero"><span class="sdd-tip">Home</span></div>
+    <div class="sdd" data-s="about"><span class="sdd-tip">About</span></div>
+    <div class="sdd" data-s="philosophy"><span class="sdd-tip">Philosophy</span></div>
+    <div class="sdd" data-s="projects"><span class="sdd-tip">Projects</span></div>
+    <div class="sdd" data-s="skills"><span class="sdd-tip">Skills</span></div>
+    <div class="sdd" data-s="certs"><span class="sdd-tip">Certs</span></div>
+    <div class="sdd" data-s="contact"><span class="sdd-tip">Contact</span></div>
+  </div>
+  <button id="btt">&#8593;</button>
+
+  <!-- COMMAND PALETTE -->
+  <div id="pal">
+    <div class="pal-box">
+      <div class="pal-row">
+        <span class="pal-ic">⌘</span>
+        <input id="pal-inp" placeholder="Search sections, projects, links..." autocomplete="off" spellcheck="false">
+        <span class="pal-k">ESC</span>
+      </div>
+      <div class="pal-list" id="pal-list"></div>
+      <div class="pal-foot">
+        <span class="pal-tip">↑↓ Navigate</span>
+        <span class="pal-tip">↵ Select</span>
+        <span class="pal-tip">ESC Close</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- NAV -->
+  <nav id="nav">
+    <a href="#hero" class="nlogo">
+      <div class="nldot"></div>Naresh<em>Goud</em>
+    </a>
+    <ul class="nlinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Work</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nact">
+      <button class="kbtn" id="kbtn">&#8984; <kbd>K</kbd></button>
+      <button class="tbtn" id="tbtn">
+        <div class="ticons"><span>&#127769;</span><span>&#9728;</span></div>
+      </button>
+      <a href="mailto:waghaditya312@gmail.com" class="ncta">Hire Me</a>
+      <button class="hbg" id="hbg"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+  <div class="mob" id="mob">
+    <button class="mobx" id="mobx">&#x2715;</button>
+    <a href="#about">About</a><a href="#projects">Work</a>
+    <a href="#skills">Skills</a><a href="#certs">Certs</a><a href="#contact">Contact</a>
+  </div>
+
+  <div class="page">
+
+    <!-- ████ 01 HERO ████ -->
+    <section id="hero">
+      <div class="hco tl"></div>
+      <div class="hco tr"></div>
+      <div class="hco bl"></div>
+      <div class="hco br"></div>
+      <div class="sln a"></div>
+      <div class="sln b"></div>
+      <div class="pw" id="pw0" style="right:-2vw;bottom:-4vw">BUILD</div>
+      <!-- Floating code deco -->
+      <div class="cdec" style="top:14rem;right:11rem;animation-delay:.7s">
+        <span style="color:var(--tx3)">const</span> <em>dev</em> <span style="color:var(--tx2)">= {</span><br>
+        &nbsp;&nbsp;stack: <em>'full'</em><span style="color:var(--tx3)">,</span><br>
+        &nbsp;&nbsp;mode: <em>'beast'</em><br>
+        <span style="color:var(--tx2)">}</span>
+      </div>
+      <div class="cdec" style="bottom:10rem;left:54%;animation-delay:1.1s;opacity:.7">
+        <span style="color:var(--tx3)">$</span> git push origin <em>main</em>
+      </div>
+
+      <div class="hgrid">
+        <div>
+          <div class="havail">
+            <div class="ap"></div>Available for work &mdash; 2026
+          </div>
+          <div class="hey">01 &mdash; Full-Stack Developer</div>
+          <h1 class="hh1">
+            <span class="hl"><span class="hli">Building things</span></span>
+            <span class="hl"><span class="hli">the web <em>remembers.</em></span></span>
+          </h1>
+          <div class="htw">
+            <span class="twpre">Currently &mdash;</span>
+            <span class="twval"><span id="twt"></span><span class="twc">|</span></span>
+          </div>
+          <p class="hdesc">23-year-old developer from Hyderabad,Telangana. I turn complex problems into clean,
+            scalable
+            software. BTech at GPECT &mdash; building things after Graduted.</p>
+          <div class="hctas">
+            <a href="#projects" class="btnf" data-mag>View My Work &rarr;</a>
+            <a href="#contact" class="btno" data-mag>Let&rsquo;s Talk</a>
+            <!-- <a href="https://dragadi-resume.vercel.app" target="_blank" class="btnsm">Resume &#8599;</a> -->
+          </div>
+        </div>
+        <div class="hstats">
+          <div class="hsr">
+            <div>
+              <div class="hsn" data-count="1"><span class="cnt">0</span><em>+</em></div>
+            </div>
+            <div class="hsl">Years Professional Experience</div>
+          </div>
+          <!-- <div class="hsr">
+            <div>
+              <div class="hsn" data-count="500"><span class="cnt">0</span><em>+</em></div>
+            </div>
+            <div class="hsl">Students Impacted Daily</div>
+          </div> -->
+          <div class="hsr">
+            <div>
+              <div class="hsn" data-count="2"><span class="cnt">0</span><em>+</em></div>
+            </div>
+            <div class="hsl">Projects Shipped</div>
+          </div>
+          <div class="hsr">
+            <div>
+              <div class="hsn" data-count="2"><span class="cnt">0</span></div>
+            </div>
+            <div class="hsl">Certifications</div>
+          </div>
+          <div class="hsr">
+            <div>
+              <div class="hsn" style="font-size:1.85rem" data-count="8.71" data-dec="2"><span class="cnt">0</span></div>
+            </div>
+            <div class="hsl">CGPA &mdash; Bachelor&rsquo;s</div>
+          </div>
+        </div>
+      </div>
+      <div class="hbot">
+        <div class="scue">
+          <div class="sarr">&#8595;</div>Scroll to explore
+        </div>
+        <canvas id="wvc"></canvas>
+      </div>
+    </section>
+
+    <!-- MARQUEE 1 -->
+    <div class="mq">
+      <div class="mqw fw">
+        <div class="mqit"><em>Python</em>
+          <div class="mqdot"></div>
+        </div>
+        <div class="mqit"><em>AWS Certified</em>
+          <div class="mqdot"></div>
+        </div>
+        <div class="mqit"><em>Java</em>
+          <div class="mqdot"></div>
+        </div>
+        <div class="mqit"><em>Full-Stack Dev</em>
+          <div class="mqdot"></div>
+        </div>
+        <div class="mqit"><em>Node.js</em>
+          <div class="mqdot"></div>
+        </div>
+        <div class="mqit"><em>Open Source</em>
+          <div class="mqdot"></div>
+          <div class="mqit"><em>Python</em>
+            <div class="mqdot"></div>
+          </div>
+          <div class="mqit"><em>AWS Certified</em>
+            <div class="mqdot"></div>
+          </div>
+          <div class="mqit"><em>Java</em>
+            <div class="mqdot"></div>
+          </div>
+          <div class="mqit"><em>Full-Stack Dev</em>
+            <div class="mqdot"></div>
+          </div>
+          <div class="mqit"><em>Node.js</em>
+            <div class="mqdot"></div>
+          </div>
+          <div class="mqit"><em>Open Source</em>
+            <div class="mqdot"></div>
+          </div>
+          <div class="mqit"><em>Python</em>
+            <div class="mqdot"></div>
+          </div>
+          <div class="mqit"><em>AWS Certified</em>
+            <div class="mqdot"></div>
+          </div>
+          <div class="mqit"><em>Java</em>
+            <div class="mqdot"></div>
+          </div>
+          <div class="mqit"><em>Full-Stack Dev</em>
+            <div class="mqdot"></div>
+          </div>
+          <div class="mqit"><em>Node.js</em>
+            <div class="mqdot"></div>
+          </div>
+          <div class="mqit"><em>Open Source</em>
+            <div class="mqdot"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ████ 02 ABOUT ████ -->
+    <section id="about">
+      <div class="pw" id="pw1" style="right:2rem;bottom:-2vw">02</div>
+      <div class="rv-l">
+        <div class="stag">About Me</div>
+        <h2 class="s-h">The human<br>behind the <em>commits.</em></h2>
+        <p class="adesc">I&rsquo;m <strong>Naresh</strong>, a developer from <strong>Hyderabad, Telangana</strong>.
+          I started coding because I wanted to build real things &mdash; after 1 years building React &amp;Java
+          systems at G Pullaiah College, I&rsquo;m still here for the same reason.</p>
+        <p class="adesc">Currently Graduted <strong> from College</strong>. Full stack Java - Certified.
+          Off-screen: <strong>One Piece</strong>, Running </p>
+        <div class="aq rv" id="aq">
+          <p>&ldquo;Build it like someone else is watching. Ship it like you believe in it.&rdquo;</p>
+        </div>
+        <div class="pills rv d3">
+          <span class="pill">AWS Certified</span><span class="pill">Open Source</span>
+          <span class="pill">Anime Fan</span><span class="pill">Stargazer</span>
+          <span class="pill">Morning Coder</span>
+          <span class="pill">Tea &gt; Coffee</span><span class="pill">Introvert</span>
+          <span class="pill">Hyderabad &#127470;&#127475;</span>
+        </div>
+        <div class="ff-row rv d4">
+          <div class="ff">
+            <div class="ff-ic">&#9749;</div>
+            <div class="ff-lb">Fuel</div>
+            <div class="ff-vl">Tea while coding</div>
+          </div>
+          <div class="ff">
+            <div class="ff-ic">&#127772;</div>
+            <div class="ff-lb">Peak hours</div>
+            <div class="ff-vl">Before 8am</div>
+          </div>
+          <div class="ff">
+            <div class="ff-ic">&#127381;</div>
+            <div class="ff-lb">Watching</div>
+            <div class="ff-vl">One Piece</div>
+          </div>
+          <div class="ff">
+            <div class="ff-ic">&#128301;</div>
+            <div class="ff-lb">Hobby</div>
+            <div class="ff-vl">Stargazing</div>
+          </div>
+        </div>
+      </div>
+      <div class="rv-r d2">
+        <div class="stag">Timeline</div>
+        <div class="tl" id="tl">
+          <div class="tl-line" id="tlline"></div>
+          <div class="tli rv d1">
+            <div class="tly">2025&#8594;</div>
+            <div>
+              <div class="tlr">Graduated Student(ECE) &amp; Dev</div>
+              <div class="tlo">GPCET Kurnool &middot; BTech</div>
+              <div class="tld">&middot; Roll 034. CGPA 8.71</div>
+            </div>
+          </div>
+          <div class="tli rv d2">
+            <div class="tly">2022&ndash;25</div>
+            <div>
+              <div class="tlr">Pursived Graduation(FullTime)</div>
+              <div class="tlo">G pullaiah College, Kurnool</div>
+              <div class="tld">Learn Frontend &amp; Introduction to Data Structures</div>
+            </div>
+          </div>
+          <!-- <div class="tli rv d3"> -->
+          <!-- <div class="tly">Jun '25</div> -->
+          <!-- <div> -->
+          <!-- <div class="tlr">3 Certifications</div> -->
+          <!-- <div class="tlo">AWS &middot; TATA Forage &middot; BCG X</div> -->
+          <!-- <div class="tld">Solutions Architecture, Cybersecurity, Generative AI &mdash; all in one legendary month.
+              </div> -->
+          <!-- </div> -->
+          <!-- </div> -->
+          <div class="tli rv d4">
+            <div class="tly">2019&ndash;22</div>
+            <div>
+              <div class="tlr">Diploma &middot; CGPA 8.1</div>
+              <div class="tlo">ESC Government polytechnic</div>
+              <div class="tld">Foundation: C,networking. First lines of code that did something
+                real.(Sem 6)</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MARQUEE 2 -->
+    <div class="mq b">
+      <div class="mqw rv">
+        <div class="mqit"><em>Clean Code</em>
+          <div class="mqdot"></div>
+        </div>
+        <div class="mqit"><em>Production Ready</em>
+          <div class="mqdot"></div>
+        </div>
+        <div class="mqit"><em>Problem Solver</em>
+          <div class="mqdot"></div>
+        </div>
+        <div class="mqit"><em>Always Shipping</em>
+          <div class="mqdot"></div>
+        </div>
+        <div class="mqit"><em>Deep Work</em>
+          <div class="mqdot"></div>
+        </div>
+        <div class="mqit"><em>Security Minded</em>
+          <div class="mqdot"></div>
+        </div>
+        <div class="mqit"><em>Performance First</em>
+          <div class="mqdot"></div>
+        </div>
+        <div class="mqit"><em>Good Docs</em>
+          <div class="mqdot"></div>
+        </div>
+        <div class="mqit"><em>Clean Code</em>
+          <div class="mqdot"></div>
+        </div>
+        <div class="mqit"><em>Production Ready</em>
+          <div class="mqdot"></div>
+        </div>
+        <div class="mqit"><em>Problem Solver</em>
+          <div class="mqdot"></div>
+        </div>
+        <div class="mqit"><em>Always Shipping</em>
+          <div class="mqdot"></div>
+        </div>
+        <div class="mqit"><em>Deep Work</em>
+          <div class="mqdot"></div>
+        </div>
+        <div class="mqit"><em>Security Minded</em>
+          <div class="mqdot"></div>
+        </div>
+        <div class="mqit"><em>Performance First</em>
+          <div class="mqdot"></div>
+        </div>
+        <div class="mqit"><em>Good Docs</em>
+          <div class="mqdot"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ████ 03 PHILOSOPHY ████ -->
+    <section id="philosophy">
+      <div class="phibg">
+        <div class="phibgw" id="pw2">CODE</div>
+      </div>
+      <div style="position:absolute;width:100%;pointer-events:none;z-index:2">
+        <div class="phl rv" style="top:22%"></div>
+        <div class="phl rv d2" style="bottom:22%"></div>
+      </div>
+      <div class="phic rv">
+        <div class="stag" style="justify-content:center;margin-bottom:2rem">Philosophy</div>
+        <p class="phiq" id="phiq">&ldquo;Software isn&rsquo;t just <em>logic</em> &mdash; it&rsquo;s the closest thing
+          to architecture anyone can build <em>alone.&rdquo;</em></p>
+        <div class="phia">&mdash; Naresh &nbsp;&middot;&nbsp; 2026</div>
+      </div>
+    </section>
+
+    <!-- ████ 04 PROJECTS ████ -->
+    <section id="projects">
+      <div class="pw" id="pw3" style="right:2rem;bottom:-2vw">04</div>
+      <div class="pjhdr rv">
+        <div>
+          <div class="stag">Featured Work</div>
+          <h2 class="s-h" style="margin-bottom:0">Things I&rsquo;ve <em>shipped.</em></h2>
+        </div>
+        <div class="pjct">06 Projects &mdash; Hover to flip</div>
+      </div>
+
+      <!-- ALTER featured -->
+      <div class="pfeat rv d1">
+        <div class="pfv">
+          <div class="pfvbg" id="pw4">D</div>
+          <div class="pfvlive">&#9679; Live Production</div>
+          <div class="pfvlogo"></div>
+        </div>
+        <div class="pfinfo">
+          <div>
+            <div class="pfn2">01 / Featured &mdash; AI Tool</div>
+            <div class="pfname">Docuchat AI &mdash; AI Document Reader</div>
+            <p class="pfdesc">The ultimate study partner and research assistant. Upload notes, tech docs, or research
+              papers and get answers
+              instantly. No jargon, just clear results. powered </p>
+            <div class="ptags"><span class="ptag">React</span><span class="ptag">Groq API</span></div>
+          </div>
+          <div class="pfls">
+            <a href="https://docbot-blush.vercel.app/" target="_blank" class="plm" data-mag>Live Demo &rarr;</a>
+            <a href="https://github.com/Nareshgouddev/docbot" target="_blank" class="plg">GitHub &#8599;</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3D flip card grid -->
+      <!-- <div class="pgrid">
+      <div class="pfc rv d2">
+        <div class="pfc-in">
+          <div class="pf">
+            <div class="pcd dlv"></div>
+            <div class="pcn">02</div>
+            <div class="pct" data-sc>Chef2Door</div>
+            <p class="pcd2">CLI automation on npm. <code style="color:var(--gd);font-size:.74em">npx dragadix</code>
+              &mdash; developer ergonomics in one command. Cross-platform, zero config.</p>
+            <div class="ptg2"><span>Node.js</span><span>npm</span><span>CLI</span><span>Published</span></div>
+          </div>
+          <div class="pb">
+            <div class="pb-h">Details &#8595;</div>
+            <p class="pb-b">Published to npm registry. Automates repetitive dev tasks with a clean CLI. Zero
+              dependencies, works on Mac/Windows/Linux. Built because repetition is creativity&rsquo;s enemy.</p>
+            <div class="pb-ls"><a href="https://github.com/dragaditya" target="_blank" class="pb-lk">GitHub &rarr;</a>
+            </div>
+            <div class="pb-st lv">&#9679; Live on npm</div>
+          </div>
+        </div>
+      </div>
+      <div class="pfc rv d3">
+        <div class="pfc-in">
+          <div class="pf">
+            <div class="pcd dwp"></div>
+            <div class="pcn">03</div>
+            <div class="pct" data-sc>BurnerNotes</div>
+            <p class="pcd2">One-time self-destructing encrypted messages. Read once, gone forever. End-to-end
+              encrypted. Zero-trace. Privacy-first.</p>
+            <div class="ptg2"><span>Node.js</span><span>Encryption</span><span>Privacy</span></div>
+          </div>
+          <div class="pb">
+            <div class="pb-h">Details &#8595;</div>
+            <p class="pb-b">Read-once architecture &mdash; the moment a note is read, deleted from server forever. No
+              accounts, no logging, no tracking. Built because not every message deserves to live forever.</p>
+            <div class="pb-ls"><span style="font-family:'Space Mono',monospace;font-size:.54rem;color:var(--tx3)">In
+                development</span></div>
+            <div class="pb-st wp">&#9675; In Development</div>
+          </div>
+        </div>
+      </div>
+      <div class="pfc rv d4">
+        <div class="pfc-in">
+          <div class="pf">
+            <div class="pcd dwp"></div>
+            <div class="pcn">04</div>
+            <div class="pct" data-sc>ElderGuardian</div>
+            <p class="pcd2">AI fall detection, real-time emergency alerts, caregiver dashboard, GPS tracking. Built
+              for Indian households and elderly safety.</p>
+            <div class="ptg2"><span>AI/ML</span><span>React Native</span><span>IoT</span></div>
+          </div>
+          <div class="pb">
+            <div class="pb-h">Details &#8595;</div>
+            <p class="pb-b">Fall detection using device accelerometer + ML model. Instant SMS/call to caregivers.
+              Large text, simple UI designed for elderly Indian users on 4G networks.</p>
+            <div class="pb-ls"><span style="font-family:'Space Mono',monospace;font-size:.54rem;color:var(--tx3)">Design
+                phase</span></div>
+            <div class="pb-st wp">&#9675; In Design</div>
+          </div>
+        </div>
+      </div>
+      <div class="pfc rv d3">
+        <div class="pfc-in">
+          <div class="pf">
+            <div class="pcd dlv"></div>
+            <div class="pcn">05</div>
+            <div class="pct" data-sc>LibSys</div>
+            <p class="pcd2">Java library system at Pratap College. Catalog, student records, fine calculations,
+              monthly reports. 500+ daily users for 3 years.</p>
+            <div class="ptg2"><span>Java</span><span>MySQL</span><span>Swing</span></div>
+          </div>
+          <div class="pb">
+            <div class="pb-h">Details &#8595;</div>
+            <p class="pb-b">Handles book cataloging, borrow/return tracking, fine calculations, monthly reports. Still
+              running after 3 years without a major bug.</p>
+            <div class="pb-ls"><a href="https://github.com/dragaditya" target="_blank" class="pb-lk">GitHub &rarr;</a>
+            </div>
+            <div class="pb-st lv">&#9679; Running in Production</div>
+          </div>
+        </div>
+      </div>
+      <div class="pfc rv d4">
+        <div class="pfc-in">
+          <div class="pf">
+            <div class="pcd dlv"></div>
+            <div class="pcn">06</div>
+            <div class="pct" data-sc>AttendBot</div>
+            <p class="pcd2">Automated Python attendance at Pratap College. Integrated with college infra, daily
+              reports and summaries. Still running.</p>
+            <div class="ptg2"><span>Python</span><span>MySQL</span><span>Automation</span></div>
+          </div>
+          <div class="pb">
+            <div class="pb-h">Details &#8595;</div>
+            <p class="pb-b">Automated the entire attendance workflow &mdash; data capture, aggregation, report
+              generation, export. Saves 2+ hours of manual work daily. Integrated with existing college database.</p>
+            <div class="pb-ls"><a href="https://github.com/dragaditya" target="_blank" class="pb-lk">GitHub &rarr;</a>
+            </div>
+            <div class="pb-st lv">&#9679; Running in Production</div>
+          </div>
+        </div>
+      </div>
+    </div> -->
+    </section>
+
+    <!-- ████ 05 SKILLS ████ -->
+    <section id="skills">
+      <div class="pw" id="pw5" style="right:2rem;bottom:-2vw">05</div>
+      <div class="skl">
+        <div class="rv-l">
+          <div class="stag">Proficiency</div>
+          <h2 class="s-h">Tools of<br><em>the craft.</em></h2>
+          <p class="skdesc">1 years building across stacks</p>
+          <div class="sk-note rv d3">
+            <div>Strongest: <span>Java &amp; React</span></div>
+            <div>Learning: <span>Spring Boot</span></div>
+            <div>Next target: <span>AI/ML</span></div>
+            <div>Always improving: <span>System Design</span></div>
+          </div>
+          <div class="sk-rings rv d4" id="skrings">
+            <div class="skr">
+              <div class="skr-w"><svg viewBox="0 0 46 46" width="46" height="46">
+                  <circle class="skr-bg" cx="23" cy="23" r="19" />
+                  <circle class="skr-fg" cx="23" cy="23" r="19" data-p="90" />
+                </svg></div>
+              <div class="skr-lbl">Python</div>
+            </div>
+            <div class="skr">
+              <div class="skr-w"><svg viewBox="0 0 46 46" width="46" height="46">
+                  <circle class="skr-bg" cx="23" cy="23" r="19" />
+                  <circle class="skr-fg" cx="23" cy="23" r="19" data-p="87" />
+                </svg></div>
+              <div class="skr-lbl">AWS</div>
+            </div>
+            <div class="skr">
+              <div class="skr-w"><svg viewBox="0 0 46 46" width="46" height="46">
+                  <circle class="skr-bg" cx="23" cy="23" r="19" />
+                  <circle class="skr-fg" cx="23" cy="23" r="19" data-p="85" />
+                </svg></div>
+              <div class="skr-lbl">Java</div>
+            </div>
+            <div class="skr">
+              <div class="skr-w"><svg viewBox="0 0 46 46" width="46" height="46">
+                  <circle class="skr-bg" cx="23" cy="23" r="19" />
+                  <circle class="skr-fg" cx="23" cy="23" r="19" data-p="80" />
+                </svg></div>
+              <div class="skr-lbl">JS</div>
+            </div>
+            <div class="skr">
+              <div class="skr-w"><svg viewBox="0 0 46 46" width="46" height="46">
+                  <circle class="skr-bg" cx="23" cy="23" r="19" />
+                  <circle class="skr-fg" cx="23" cy="23" r="19" data-p="89" />
+                </svg></div>
+              <div class="skr-lbl">Git</div>
+            </div>
+          </div>
+        </div>
+        <div class="rv-r d2" id="skbody">
+          <div class="skcat">
+            <div class="skcl">Languages</div>
+            <div class="skrow"><span class="sknm">Java</span>
+              <div class="sktr">
+                <div class="skbar" data-w="95"></div>
+              </div><span class="skpct">95%</span>
+            </div>
+            <div class="skrow"><span class="sknm">Python</span>
+              <div class="sktr">
+                <div class="skbar" data-w="50"></div>
+              </div><span class="skpct">50%</span>
+            </div>
+            <div class="skrow"><span class="sknm">JavaScript</span>
+              <div class="sktr">
+                <div class="skbar" data-w="85"></div>
+              </div><span class="skpct">85%</span>
+            </div>
+            <div class="skrow"><span class="sknm">C++</span>
+              <div class="sktr">
+                <div class="skbar" data-w="74"></div>
+              </div><span class="skpct">74%</span>
+            </div>
+            <div class="skrow"><span class="sknm">SQL</span>
+              <div class="sktr">
+                <div class="skbar" data-w="85"></div>
+              </div><span class="skpct">85%</span>
+            </div>
+          </div>
+          <div class="skcat">
+            <div class="skcl">Cloud &amp; Infrastructure</div>
+            <div class="skrow"><span class="sknm">AWS</span>
+              <div class="sktr">
+                <div class="skbar" data-w="87"></div>
+              </div><span class="skpct">87%</span>
+            </div>
+            <div class="skrow"><span class="sknm">Linux</span>
+              <div class="sktr">
+                <div class="skbar" data-w="82"></div>
+              </div><span class="skpct">82%</span>
+            </div>
+            <!-- <div class="skrow"><span class="sknm">Cloud Ops</span>
+            <div class="sktr">
+              <div class="skbar" data-w="80"></div>
+            </div><span class="skpct">80%</span>
+          </div> -->
+            <div class="skrow"><span class="sknm">Docker</span>
+              <div class="sktr">
+                <div class="skbar" data-w="65"></div>
+              </div><span class="skpct">65%</span>
+            </div>
+          </div>
+          <div class="skcat">
+            <div class="skcl">Frameworks &amp; Tools</div>
+            <!-- <div class="skrow"><span class="sknm">Node.js</span>
+            <div class="sktr">
+              <div class="skbar" data-w=""></div>
+            </div><span class="skpct">76%</span>
+          </div> -->
+            <div class="skrow"><span class="sknm">React</span>
+              <div class="sktr">
+                <div class="skbar" data-w="80"></div>
+              </div><span class="skpct">80%</span>
+            </div>
+            <!-- <div class="skrow"><span class="sknm">Flask</span>
+            <div class="sktr">
+              <div class="skbar" data-w="78"></div>
+            </div><span class="skpct">78%</span>
+          </div> -->
+            <div class="skrow"><span class="sknm">Git</span>
+              <div class="sktr">
+                <div class="skbar" data-w="89"></div>
+              </div><span class="skpct">89%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ████ 06 CERTS ████ -->
+    <!-- <section id="certs">
+    <div class="pw" id="pw6" style="right:2rem;bottom:-2vw">06</div>
+    <div class="stag rv">Credentials</div>
+    <h2 class="s-h rv d1" style="margin-bottom:2.4rem">What I&rsquo;ve <em>earned.</em></h2>
+    <div class="cg">
+      <div class="cc rv-s d1">
+        <div class="cc-ic">&#9889;</div>
+        <div class="cc-nm">AWS Solutions Architect</div>
+        <div class="cc-is">Amazon Web Services</div>
+        <div class="cc-yr">June 2025<div class="cc-vf">Associate Level &mdash; Cloud Design</div>
+        </div>
+      </div>
+      <div class="cc rv-s d2">
+        <div class="cc-ic">&#128274;</div>
+        <div class="cc-nm">Cybersecurity Analyst</div>
+        <div class="cc-is">TATA &mdash; Forage</div>
+        <div class="cc-yr">June 2025<div class="cc-vf">Program Completed &mdash; Threat Analysis</div>
+        </div>
+      </div>
+      <div class="cc rv-s d3">
+        <div class="cc-ic">&#129302;</div>
+        <div class="cc-nm">Generative AI Fundamentals</div>
+        <div class="cc-is">BCG X</div>
+        <div class="cc-yr">June 2025<div class="cc-vf">Program Completed &mdash; LLM &amp; AI Products</div>
+        </div>
+      </div>
+    </div>
+  </section> -->
+
+    <!-- ████ 07 CONTACT ████ -->
+    <section id="contact">
+      <div class="cong"></div>
+      <div class="orb orb1"></div>
+      <div class="orb orb2"></div>
+      <div class="orb orb3"></div>
+      <div class="conin">
+        <div class="stag rv" style="justify-content:center;margin-bottom:1.4rem">Get In Touch</div>
+        <h2 class="conh rv d1">Let&rsquo;s build<br><em>something.</em></h2>
+        <p class="cond rv d2">Startup collab, freelance, or debating whether Luffy is peak fiction &mdash; I&rsquo;m
+          always down. Currently open to remote work and interesting problems.</p>
+        <div class="concards rv d3">
+          <a href="mailto:ediganareshgoud111@gmail.com" class="concard">
+            <div class="cc-lb">Email</div>
+            <div class="cc-vl">ediganareshgoud111@gmail.com</div>
+          </a>
+          <a href="https://github.com/Nareshgouddev" target="_blank" class="concard">
+            <div class="cc-lb">GitHub</div>
+            <div class="cc-vl">github.com/Nareshgouddev</div>
+          </a>
+          <!-- <a href="" target="_blank" class="concard">
+            <div class="cc-lb">Portfolio</div>
+            <div class="cc-vl">dragadi-resume.vercel.app</div>
+          </a> -->
+        </div>
+        <div class="socrow rv d4">
+          <a href="https://github.com/Nareshgouddev" target="_blank" class="soc">GitHub</a>
+          <a href="https://linkedin.com/in/nareshgoudediga" target="_blank" class="soc">LinkedIn</a>
+          <a href="https://x.com/@EDIGANARESHGOU4" target="_blank" class="soc">Twitter</a>
+          <a href="tel:+919398997732" class="soc">+91 93989 97732</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="fg">
+        <div>
+          <div class="fg-logo">Naresh<em>Goud</em></div>
+          <p class="fg-tg">Full-Stack Developer &amp;from Hyderabad,Telangana.</p>
+          <div class="fg-prn">Traniee @ Teks Academy &middot; Roll: 034</div>
+        </div>
+        <div>
+          <div class="fg-t">Navigation</div>
+          <div class="fg-ls">
+            <a href="#about" class="fg-lk">About</a><a href="#projects" class="fg-lk">Projects</a>
+            <a href="#skills" class="fg-lk">Skills</a>
+            <!-- <a href="#certs" class="fg-lk">Certifications</a> -->
+            <a href="#contact" class="fg-lk">Contact</a>
+          </div>
+        </div>
+        <div>
+          <div class="fg-t">Connect</div>
+          <div class="fg-ls">
+            <a href="https://github.com/Nareshgouddev" target="_blank" class="fg-lk">GitHub &mdash; NareshGoud</a>
+            <a href="https://linkedin.com/in/nareshgoudediga" target="_blank" class="fg-lk">LinkedIn</a>
+            <!-- <a href="https://instagram.com/_dragadi" target="_blank" class="fg-lk">Instagram &mdash; _dragadi</a> -->
+            <!-- <a href="https://dragadi-resume.vercel.app" target="_blank" class="fg-lk">Portfolio Website</a> -->
+            <a href="https://docbot-blush.vercel.app/" target="_blank" class="fg-lk">DocuChat AI &mdash; Live Demo</a>
+          </div>
+        </div>
+      </div>
+      <div class="fbot">
+        <div class="fl">Crafted with obsession by <em>NareshGoud</em> &mdash; single file, zero frameworks</div>
+        <div class="fst">All systems operational</div>
+        <div class="fr">&copy; 2026 &mdash; Hyderabad, Telangana &#127470;&#127475;</div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script>
+    "use strict";
+    // ── INIT ──
+    const H = document.documentElement;
+    const saved = localStorage.getItem("aw7") || "dark";
+    H.setAttribute("data-theme", saved);
+
+    // ── LOADER ──
+    const lbar = document.getElementById("lbar"), lpct = document.getElementById("lpct");
+    let lp = 0, ldone = false;
+    const lint = setInterval(() => {
+      lp += Math.random() * 14 + 2;
+      if (lp >= 100) { lp = 100; clearInterval(lint); }
+      lbar.style.width = lp + "%"; lpct.textContent = Math.floor(lp) + "%";
+      if (lp >= 100 && !ldone) {
+        ldone = true; setTimeout(() => {
+          document.getElementById("loader").classList.add("done");
+          document.getElementById("sdnav").classList.add("on");
+          runCounters(); animateCircleRings();
+        }, 480);
+      }
+    }, 70);
+
+    // ── LENIS SMOOTH SCROLL (custom) ──
+    let scrollY = 0, targetY = 0, ease = 0.096, rafId;
+    function lerp(a, b, t) { return a + (b - a) * t; }
+    function smoothScroll() {
+      scrollY = lerp(scrollY, targetY, ease);
+      if (Math.abs(scrollY - targetY) > 0.1) rafId = requestAnimationFrame(smoothScroll);
+    }
+    // We use native scroll since lenis CDN may not always load; rely on window.scrollY
+    let winScrollY = 0;
+    window.addEventListener("scroll", () => { winScrollY = window.scrollY; updateProgress(); updateNav(); updateSideDots(); updateBTT(); }, { passive: true });
+
+    function updateProgress() {
+      const p = winScrollY / (document.body.scrollHeight - innerHeight) || 0;
+      document.getElementById("prog").style.width = (Math.min(p, 1) * 100) + "%";
+    }
+
+    // ── CURSOR TRAILS ──
+    const cdot = document.getElementById("cdot"), cring = document.getElementById("cring"), clabel = document.getElementById("clabel");
+    const TC = 9, trails = [], tc = document.getElementById("trails");
+    for (let i = 0; i < TC; i++) {
+      const el = document.createElement("div"); el.className = "trail";
+      const s = Math.max(1, 5 - i * .48), op = Math.max(.05, .44 - i * .048);
+      el.style.cssText = "width:" + s + "px;height:" + s + "px;opacity:" + op + ";";
+      tc.appendChild(el); trails.push({ el, x: innerWidth / 2, y: innerHeight / 2 });
+    }
+    let mx = innerWidth / 2, my = innerHeight / 2, rx = mx, ry = my;
+    document.addEventListener("mousemove", e => { mx = e.clientX; my = e.clientY; cdot.style.left = mx + "px"; cdot.style.top = my + "px"; });
+    (function animCursor() {
+      let px = mx, py = my;
+      trails.forEach((t, i) => {
+        const f = .2 - i * .018; t.x += (px - t.x) * f; t.y += (py - t.y) * f;
+        t.el.style.left = t.x + "px"; t.el.style.top = t.y + "px"; px = t.x; py = t.y;
+      });
+      rx += ((trails[2]?.x || mx) - rx) * .14; ry += ((trails[2]?.y || my) - ry) * .14;
+      cring.style.left = rx + "px"; cring.style.top = ry + "px";
+      clabel.style.left = rx + "px"; clabel.style.top = ry + "px";
+      requestAnimationFrame(animCursor);
+    })();
+    // Cursor hover states
+    document.querySelectorAll("a,button,.pfc,.cc,.concard,.tli,.hsr,.pill").forEach(el => {
+      const isLink = el.tagName === "A" || el.tagName === "BUTTON";
+      el.addEventListener("mouseenter", () => { document.body.classList.add(isLink ? "cl" : "cv"); if (!isLink) clabel.textContent = "VIEW"; });
+      el.addEventListener("mouseleave", () => { document.body.classList.remove("cl", "cv"); });
+    });
+
+    // ── THEME TOGGLE ──
+    document.getElementById("tbtn").addEventListener("click", () => {
+      const t = H.dataset.theme === "dark" ? "light" : "dark";
+      H.setAttribute("data-theme", t); localStorage.setItem("aw7", t); applyThreeTheme(t);
+    });
+
+    // ── NAV STUCK ──
+    function updateNav() {
+      document.getElementById("nav").classList.toggle("stuck", winScrollY > 50);
+    }
+
+    // ── NAV ACTIVE LINKS ──
+    const secs = ["hero", "about", "philosophy", "projects", "skills", "certs", "contact"];
+    function updateSideDots() {
+      let active = "hero";
+      secs.forEach(id => {
+        const el = document.getElementById(id); if (!el) return;
+        if (el.getBoundingClientRect().top <= innerHeight * .5) active = id;
+      });
+      document.querySelectorAll(".sdd").forEach(d => d.classList.toggle("cur", d.dataset.s === active));
+      document.querySelectorAll(".nlinks a").forEach(a => {
+        const href = a.getAttribute("href").slice(1);
+        a.classList.toggle("act", href === active);
+      });
+    }
+    document.querySelectorAll(".sdd").forEach(d => {
+      d.addEventListener("click", () => {
+        const t = document.getElementById(d.dataset.s);
+        if (t) t.scrollIntoView({ behavior: "smooth" });
+      });
+    });
+    document.querySelectorAll(".nlinks a, .mob a, .fg-lk, .soc").forEach(a => {
+      a.addEventListener("click", e => {
+        const href = a.getAttribute("href");
+        if (href && href.startsWith("#")) {
+          e.preventDefault();
+          const t = document.querySelector(href);
+          if (t) t.scrollIntoView({ behavior: "smooth" });
+          document.getElementById("mob").classList.remove("open");
+        }
+      });
+    });
+
+    // ── BTT ──
+    function updateBTT() {
+      document.getElementById("btt").classList.toggle("on", winScrollY > 500);
+    }
+    document.getElementById("btt").addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+
+    // ── MOBILE NAV ──
+    document.getElementById("hbg").addEventListener("click", () => document.getElementById("mob").classList.toggle("open"));
+    document.getElementById("mobx").addEventListener("click", () => document.getElementById("mob").classList.remove("open"));
+
+    // ── COMMAND PALETTE ──
+    const palCmds = [
+      { sec: "Navigate", ic: "🏠", lbl: "Home", sub: "Hero", action: () => scrollTo("hero") },
+      { sec: "Navigate", ic: "👤", lbl: "About Me", sub: "Bio & Timeline", action: () => scrollTo("about") },
+      { sec: "Navigate", ic: "💬", lbl: "Philosophy", sub: "Quote", action: () => scrollTo("philosophy") },
+      { sec: "Navigate", ic: "🚀", lbl: "Projects", sub: "6 Projects", action: () => scrollTo("projects") },
+      { sec: "Navigate", ic: "⚡", lbl: "Skills", sub: "Proficiency", action: () => scrollTo("skills") },
+      { sec: "Navigate", ic: "🏆", lbl: "Certifications", sub: "AWS & more", action: () => scrollTo("certs") },
+      { sec: "Navigate", ic: "📬", lbl: "Contact", sub: "Get in touch", action: () => scrollTo("contact") },
+      { sec: "Links", ic: "🔗", lbl: "Live Demo — DocuChat AI", sub: "docbot-blush.vercel.app", action: () => open("https://docbot-blush.vercel.app/", "_blank") },
+      { sec: "Links", ic: "🐙", lbl: "GitHub", sub: "NareshGoud", action: () => open("https://github.com/Nareshgouddev", "_blank") },
+      { sec: "Links", ic: "💼", lbl: "LinkedIn", sub: "NareshGoud", action: () => open("https://linkedin.com/in/nareshgoudediga", "_blank") },
+      // { sec: "Links", ic: "📄", lbl: "Resume / Portfolio", sub: "dragadi-resume.vercel.app", action: () => open("https://dragadi-resume.vercel.app", "_blank") },
+      { sec: "Actions", ic: "🌙", lbl: "Toggle Theme", sub: "Dark / Light", action: () => document.getElementById("tbtn").click() },
+      { sec: "Actions", ic: "📧", lbl: "Send Email", sub: "ediganareshgoud111@gmail.com", action: () => location.href = "mailto:ediganareshgoud111@gmail.com" },
+    ];
+    function scrollTo(id) { const el = document.getElementById(id); if (el) el.scrollIntoView({ behavior: "smooth" }); }
+
+    const pal = document.getElementById("pal"), palInp = document.getElementById("pal-inp"), palList = document.getElementById("pal-list");
+    let palIdx = 0;
+    function openPal() { pal.classList.add("open"); palInp.focus(); renderPal(""); }
+    function closePal() { pal.classList.remove("open"); palInp.value = ""; }
+    document.getElementById("kbtn").addEventListener("click", openPal);
+    pal.addEventListener("click", e => { if (e.target === pal) closePal(); });
+    document.addEventListener("keydown", e => {
+      if ((e.metaKey || e.ctrlKey) && e.key === "k") { e.preventDefault(); pal.classList.contains("open") ? closePal() : openPal(); }
+      if (e.key === "Escape") closePal();
+      if (pal.classList.contains("open")) {
+        const items = palList.querySelectorAll(".pi");
+        if (e.key === "ArrowDown") { e.preventDefault(); palIdx = Math.min(palIdx + 1, items.length - 1); renderSel(items); }
+        if (e.key === "ArrowUp") { e.preventDefault(); palIdx = Math.max(palIdx - 1, 0); renderSel(items); }
+        if (e.key === "Enter") { e.preventDefault(); const hi = palList.querySelector(".pi.hi"); if (hi) { const cmd = palCmds[parseInt(hi.dataset.i)]; if (cmd) { cmd.action(); closePal(); } } }
+      }
+    });
+    palInp.addEventListener("input", () => { palIdx = 0; renderPal(palInp.value); });
+    function renderSel(items) { items.forEach((it, i) => it.classList.toggle("hi", i === palIdx)); }
+    function renderPal(q) {
+      const f = q.toLowerCase();
+      const filtered = palCmds.map((c, i) => ({ ...c, i })).filter(c => !q || c.lbl.toLowerCase().includes(f) || c.sub.toLowerCase().includes(f) || c.sec.toLowerCase().includes(f));
+      if (!filtered.length) { palList.innerHTML = '<div class="pi-empty">No results for "' + q + '"</div>'; return; }
+      let html = "", lastSec = "";
+      filtered.forEach((c, idx) => {
+        if (c.sec !== lastSec) { html += '<div class="pi-sec">' + c.sec + '</div>'; lastSec = c.sec; }
+        html += '<div class="pi' + (idx === palIdx ? ' hi' : '') + '" data-i="' + c.i + '"><span class="pi-ic">' + c.ic + '</span><span class="pi-lbl">' + c.lbl + '</span><span class="pi-sub">' + c.sub + '</span></div>';
+      });
+      palList.innerHTML = html;
+      palList.querySelectorAll(".pi").forEach((el, idx) => {
+        el.addEventListener("mouseenter", () => { palIdx = idx; renderSel(palList.querySelectorAll(".pi")); });
+        el.addEventListener("click", () => { const cmd = palCmds[parseInt(el.dataset.i)]; if (cmd) { cmd.action(); closePal(); } });
+      });
+    }
+
+    // ── TYPEWRITER ──
+    const roles = ["Full-Stack Developer", "AWS Solutions Architect", "Open Source Builder", "Problem Solver"];
+    let ri = 0, ci = 0, del = false; const tw = document.getElementById("twt");
+    function typeIt() {
+      const c = roles[ri];
+      if (!del) { tw.textContent = c.slice(0, ++ci); if (ci === c.length) { del = true; setTimeout(typeIt, 2600); return; } }
+      else { tw.textContent = c.slice(0, --ci); if (ci === 0) { del = false; ri = (ri + 1) % roles.length; } }
+      setTimeout(typeIt, del ? 42 : 90);
+    }
+    setTimeout(typeIt, 1600);
+
+    // ── WAVEFORM ──
+    const wvc = document.getElementById("wvc"), wctx = wvc.getContext("2d");
+    let wt = 0;
+    function resizeWave() { wvc.width = wvc.offsetWidth; wvc.height = wvc.offsetHeight; }
+    resizeWave(); window.addEventListener("resize", resizeWave);
+    (function drawWave() {
+      const W = wvc.width, G = wvc.height; wctx.clearRect(0, 0, W, G);
+      const bars = Math.floor(W / 5), light = H.dataset.theme === "light", col = light ? "122,77,12" : "201,169,110";
+      for (let i = 0; i < bars; i++) {
+        const x = (i / bars) * W, a = Math.sin(i * .14 + wt) * .5 + .5, b = Math.sin(i * .07 + wt * 1.4 + 1.5) * .3 + .35;
+        const h = (a * b + .06) * G * .85;
+        const g = wctx.createLinearGradient(0, G, 0, G - h); g.addColorStop(0, "rgba(" + col + ",0)"); g.addColorStop(1, "rgba(" + col + ",.62)");
+        wctx.fillStyle = g; wctx.fillRect(x, G - h, 2.6, h);
+      }
+      wt += .016; requestAnimationFrame(drawWave);
+    })();
+
+    // ── COUNTERS ──
+    function runCounters() {
+      document.querySelectorAll("[data-count]").forEach(el => {
+        const target = parseFloat(el.dataset.count), dec = parseInt(el.dataset.dec || 0), span = el.querySelector(".cnt");
+        if (!span) return; let st = null; const dur = 2000;
+        (function step(ts) {
+          if (!st) st = ts; const p = Math.min((ts - st) / dur, 1), v = (1 - Math.pow(1 - p, 4)) * target;
+          span.textContent = dec ? v.toFixed(dec) : Math.floor(v); if (p < 1) requestAnimationFrame(step);
+        })(performance.now());
+      });
+    }
+
+    // ── INTERSECTION OBSERVER / REVEALS ──
+    const rvObs = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); rvObs.unobserve(e.target); } });
+    }, { threshold: .07 });
+    document.querySelectorAll(".rv,.rv-l,.rv-r,.rv-s,.rv-clip,.phl").forEach(el => rvObs.observe(el));
+
+    // ── TIMELINE DRAW-ON ──
+    const tlObs = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) { document.getElementById("tlline").classList.add("on"); tlObs.unobserve(e.target); } });
+    }, { threshold: .15 });
+    const tl = document.getElementById("tl"); if (tl) tlObs.observe(tl);
+
+    // ── BLOCKQUOTE LINE ──
+    const aqObs = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add("drawn"); aqObs.unobserve(e.target); } });
+    }, { threshold: .4 });
+    const aq = document.getElementById("aq"); if (aq) aqObs.observe(aq);
+
+    // ── PHILOSOPHY CHARACTER REVEAL ──
+    function wrapChars(el) {
+      const nodes = [...el.childNodes], result = [];
+      nodes.forEach(n => {
+        if (n.nodeType === 3) {
+          n.textContent.split("").forEach(c => {
+            const s = document.createElement("span"); s.className = "ch"; s.textContent = c; result.push(s);
+          });
+        } else if (n.tagName === "EM") {
+          const em = document.createElement("em");
+          n.textContent.split("").forEach(c => {
+            const s = document.createElement("span"); s.className = "ch"; s.textContent = c; em.appendChild(s); result.push(s);
+          });
+          result.push(em);
+        }
+      });
+      el.innerHTML = "";
+      result.forEach(s => { if (s.tagName === "EM") el.appendChild(s); else el.appendChild(s); });
+      return el.querySelectorAll(".ch");
+    }
+    const phq = document.getElementById("phiq");
+    if (phq) {
+      const chars = wrapChars(phq);
+      const phObs = new IntersectionObserver(entries => {
+        entries.forEach(e => {
+          if (e.isIntersecting) {
+            chars.forEach((ch, i) => setTimeout(() => ch.style.cssText = "opacity:1;transform:none", i * 18));
+            phObs.unobserve(e.target);
+          }
+        });
+      }, { threshold: .4 });
+      phObs.observe(phq);
+    }
+
+    // ── SKILL BARS ──
+    const skObs = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.querySelectorAll(".skbar").forEach((b, i) => setTimeout(() => b.style.width = b.dataset.w + "%", i * 55));
+          skObs.unobserve(e.target);
+        }
+      });
+    }, { threshold: .12 });
+    const skb = document.getElementById("skbody"); if (skb) skObs.observe(skb);
+
+    // ── CIRCULAR SKILL RINGS ──
+    function animateCircleRings() {
+      const rObs = new IntersectionObserver(entries => {
+        entries.forEach(e => {
+          if (e.isIntersecting) {
+            e.target.querySelectorAll(".skr-fg").forEach((fg, i) => {
+              const pct = parseFloat(fg.dataset.p) / 100;
+              const circ = 2 * Math.PI * 19;
+              setTimeout(() => { fg.style.strokeDashoffset = circ * (1 - pct); }, i * 80);
+            });
+            rObs.unobserve(e.target);
+          }
+        });
+      }, { threshold: .12 });
+      const sk = document.getElementById("skrings"); if (sk) rObs.observe(sk);
+    }
+
+    // ── PARALLAX GHOST WORDS ──
+    const pws = [
+      { id: "pw0", s: .28 }, { id: "pw1", s: -.22 }, { id: "pw2", s: .15 },
+      { id: "pw3", s: -.2 }, { id: "pw4", s: .32 }, { id: "pw5", s: .18 }, { id: "pw6", s: -.18 },
+    ];
+    const pwRefs = pws.map(p => ({ el: document.getElementById(p.id), s: p.s })).filter(x => x.el);
+    function doParallax() {
+      pwRefs.forEach(({ el, s }) => {
+        const sec = el.closest("section") || el.parentElement;
+        if (!sec) return;
+        const rect = sec.getBoundingClientRect();
+        el.style.transform = "translateY(" + (rect.top * s * .35) + "px)";
+      });
+    }
+    window.addEventListener("scroll", doParallax, { passive: true });
+
+    // ── TEXT SCRAMBLE on hover (project card names) ──
+    const CHARS = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789#@$%";
+    function scramble(el) {
+      const orig = el.dataset.orig || el.textContent; el.dataset.orig = orig;
+      let it = 0; const total = orig.length * 2;
+      const id = setInterval(() => {
+        el.textContent = orig.split("").map((c, i) => i < it / 2 ? c : c === " " ? " " : CHARS[Math.floor(Math.random() * CHARS.length)]).join("");
+        if (++it >= total) { el.textContent = orig; clearInterval(id); }
+      }, 26);
+    }
+    document.querySelectorAll("[data-sc]").forEach(el => {
+      el.closest(".pfc")?.addEventListener("mouseenter", () => scramble(el));
+    });
+
+    // ── MAGNETIC BUTTONS ──
+    document.querySelectorAll("[data-mag]").forEach(btn => {
+      btn.addEventListener("mousemove", e => {
+        const r = btn.getBoundingClientRect();
+        const dx = (e.clientX - r.left - r.width / 2) * .28, dy = (e.clientY - r.top - r.height / 2) * .28;
+        btn.style.transform = "translate(" + dx + "px," + dy + "px)";
+      });
+      btn.addEventListener("mouseleave", () => btn.style.transform = "");
+    });
+
+    // ── 3D TILT on project cards ──
+    document.querySelectorAll(".pfc").forEach(card => {
+      card.addEventListener("mousemove", e => {
+        const r = card.getBoundingClientRect();
+        const dx = (e.clientX - (r.left + r.width / 2)) / (r.width / 2);
+        const dy = (e.clientY - (r.top + r.height / 2)) / (r.height / 2);
+        card.querySelector(".pfc-in").style.transform = "perspective(1100px) rotateX(" + (dy * -6) + "deg) rotateY(" + (dx * 6) + "deg) rotateY(0deg)";
+      });
+      card.addEventListener("mouseleave", () => { card.querySelector(".pfc-in").style.transform = ""; });
+      // note: hover CSS handles the flip, JS tilt only fires when not flipped
+    });
+
+    // ── RESIZE ──
+    window.addEventListener("resize", () => {
+      try { if (renderer) { camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix(); renderer.setSize(innerWidth, innerHeight); } } catch (e) { }
+      resizeWave();
+    });
+
+    // ────────── THREE.JS ──────────
+    let renderer, scene, camera, rg, matMain, matR2, matR3, ptM, pts, m1, m2, m3;
+    try {
+      const c3 = document.getElementById("c3");
+      renderer = new THREE.WebGLRenderer({ canvas: c3, antialias: true, alpha: true });
+      renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+      renderer.setSize(innerWidth, innerHeight);
+      renderer.setClearColor(0, 0);
+      renderer.toneMapping = THREE.ACESFilmicToneMapping;
+      renderer.toneMappingExposure = 1.22;
+
+      scene = new THREE.Scene();
+      camera = new THREE.PerspectiveCamera(48, innerWidth / innerHeight, .1, 100);
+      camera.position.set(0, 0, 6.2);
+
+      scene.add(new THREE.AmbientLight(0x100c06, 4.5));
+      const L1 = new THREE.PointLight(0xC9A96E, 22, 32); L1.position.set(5, 4, 5); scene.add(L1);
+      const L2 = new THREE.PointLight(0xfff0dd, 11, 26); L2.position.set(-5, -3, 4); scene.add(L2);
+      scene.add(new THREE.PointLight(0x8B6914, 5, 18)).position.set(0, -6, -2);
+      scene.add(new THREE.PointLight(0xffffff, 3, 14)).position.set(0, 6, 3);
+
+      rg = new THREE.Group(); scene.add(rg);
+
+      matMain = new THREE.MeshStandardMaterial({ color: 0x1e1508, metalness: .98, roughness: .02, emissive: new THREE.Color(0xC9A96E), emissiveIntensity: .14 });
+      m1 = new THREE.Mesh(new THREE.TorusGeometry(1.72, .43, 3, 200), matMain); rg.add(m1);
+
+      matR2 = new THREE.MeshStandardMaterial({ color: 0x140f03, metalness: .96, roughness: .06, emissive: new THREE.Color(0xE8D5A3), emissiveIntensity: .16 });
+      m2 = new THREE.Mesh(new THREE.TorusGeometry(1.08, .24, 3, 140), matR2); m2.rotation.y = Math.PI / 2; rg.add(m2);
+
+      matR3 = new THREE.MeshStandardMaterial({ color: 0x0f0b02, metalness: .99, roughness: .01, emissive: new THREE.Color(0xC9A96E), emissiveIntensity: .09 });
+      m3 = new THREE.Mesh(new THREE.TorusGeometry(1.38, .14, 3, 120), matR3); m3.rotation.x = Math.PI / 4; m3.rotation.z = Math.PI / 6; rg.add(m3);
+
+      // Wireframe overlay
+      rg.add(new THREE.Mesh(new THREE.TorusGeometry(1.72, .44, 3, 200), new THREE.MeshBasicMaterial({ color: 0xC9A96E, wireframe: true, transparent: true, opacity: .027 })));
+      // Inner glow shell
+      rg.add(new THREE.Mesh(new THREE.TorusGeometry(1.72, .72, 3, 200), new THREE.MeshBasicMaterial({ color: 0xC9A96E, transparent: true, opacity: .021, side: THREE.BackSide, blending: THREE.AdditiveBlending, depthWrite: false })));
+      // Outer glow shell
+      rg.add(new THREE.Mesh(new THREE.TorusGeometry(1.72, 1.22, 3, 200), new THREE.MeshBasicMaterial({ color: 0xC9A96E, transparent: true, opacity: .008, side: THREE.BackSide, blending: THREE.AdditiveBlending, depthWrite: false })));
+
+      // Particles
+      const pN = 145, pg = new THREE.BufferGeometry(), pp = new Float32Array(pN * 3);
+      for (let i = 0; i < pN; i++) {
+        const t = Math.random() * Math.PI * 2, p2 = (Math.random() - .5) * Math.PI, r = 2.5 + (Math.random() - .5) * 2.6;
+        pp[i * 3] = r * Math.cos(t) * Math.cos(p2); pp[i * 3 + 1] = r * Math.sin(p2) * .46; pp[i * 3 + 2] = r * Math.sin(t) * Math.cos(p2);
+      }
+      pg.setAttribute("position", new THREE.BufferAttribute(pp, 3));
+      ptM = new THREE.PointsMaterial({ color: 0xC9A96E, size: .019, transparent: true, opacity: .4, blending: THREE.AdditiveBlending, depthWrite: false });
+      pts = new THREE.Points(pg, ptM); rg.add(pts);
+
+    } catch (e) { console.warn("Three.js not available:", e); }
+
+    function applyThreeTheme(t) {
+      if (!matMain) return;
+      const m = t === "light" ? .48 : 1;
+      matMain.emissiveIntensity = .14 * m; matR2.emissiveIntensity = .16 * m; matR3.emissiveIntensity = .09 * m;
+      if (ptM) ptM.opacity = t === "light" ? .17 : .4;
+      scene.children.forEach(c => { if (c.isPointLight && c !== scene.children[0]) { c.intensity = c.intensity * (t === "light" ? .46 : 1); } });
+    }
+    applyThreeTheme(saved);
+
+    // Scroll states (same original 8 from V5, ring always opposite text)
+    const ST = [
+      { px: 3.2, py: 0, rX: .18, rY: 0, rZ: .25, sc: .92, cz: 6.2, r2: 0, r3: 0 },
+      { px: 0, py: -1.4, rX: .5, rY: 2.0, rZ: .42, sc: .72, cz: 7.2, r2: .7, r3: .35 },
+      { px: 0, py: 2.4, rX: 1.0, rY: 4.0, rZ: .18, sc: .6, cz: 8.2, r2: 1.2, r3: .8 },
+      { px: 3.0, py: -.2, rX: 1.4, rY: 6.0, rZ: .52, sc: .9, cz: 5.8, r2: 1.6, r3: 1.2 },
+      { px: -3.2, py: .2, rX: .8, rY: 8.2, rZ: .25, sc: .88, cz: 6.2, r2: 2.0, r3: 1.8 },
+      { px: 2.6, py: -1.6, rX: 1.1, rY: 10.0, rZ: .6, sc: .7, cz: 7.2, r2: 2.4, r3: 2.2 },
+      { px: 0, py: 2.2, rX: 1.6, rY: 12.2, rZ: .35, sc: .78, cz: 6.8, r2: 2.8, r3: 2.8 },
+      { px: 0, py: 1.8, rX: 1.4, rY: 14.0, rZ: .32, sc: .76, cz: 6.6, r2: 3.2, r3: 3.2 },
+    ];
+    function eio(t) { return t < .5 ? 2 * t * t : -1 + (4 - 2 * t) * t; }
+    function lv(a, b, t) { return a + (b - a) * eio(Math.max(0, Math.min(1, t))); }
+    function ls(a, b, t) { return { px: lv(a.px, b.px, t), py: lv(a.py, b.py, t), rX: lv(a.rX, b.rX, t), rY: lv(a.rY, b.rY, t), rZ: lv(a.rZ, b.rZ, t), sc: lv(a.sc, b.sc, t), cz: lv(a.cz, b.cz, t), r2: lv(a.r2, b.r2, t), r3: lv(a.r3, b.r3, t) }; }
+    function gst() {
+      const p = Math.min(winScrollY / (Math.max(document.body.scrollHeight - innerHeight, 1)), 1);
+      const raw = p * (ST.length - 1), lo = Math.floor(raw), hi = Math.min(lo + 1, ST.length - 1);
+      return ls(ST[lo], ST[hi], raw - lo);
+    }
+
+    let tpx = 3.2, tpy = 0, trX = .18, trY = 0, trZ = .25, tsc = .92, tcz = 6.2, tr2 = 0, tr3 = 0;
+    let aY = 0, a2X = 0, a3Z = 0, plx = 0, ply = 0, t3 = 0;
+    document.addEventListener("mousemove", e => { plx = (e.clientX / innerWidth - .5) * .36; ply = (e.clientY / innerHeight - .5) * .26; });
+
+    (function anim() {
+      requestAnimationFrame(anim);
+      if (!renderer) return;
+      t3 += .0078; aY += .0022; a2X += .005; a3Z += .0038;
+      const s = gst(), f = .036;
+      tpx += (s.px - tpx) * f; tpy += (s.py - tpy) * f;
+      trX += (s.rX - trX) * .026; trY += ((s.rY + aY) - trY) * .022;
+      trZ += (s.rZ - trZ) * f; tsc += (s.sc - tsc) * f;
+      tcz += (s.cz - tcz) * f; tr2 += ((s.r2 + a2X) - tr2) * .022; tr3 += ((s.r3 + a3Z) - tr3) * .022;
+      const fy = Math.sin(t3 * .68) * .065, fx = Math.cos(t3 * .44) * .025;
+      rg.position.set(tpx + plx * .2 + fx, tpy + fy + ply * .16, 0);
+      rg.rotation.set(trX, trY, trZ); rg.scale.setScalar(tsc);
+      m2.rotation.x = tr2; m3.rotation.z = tr3;
+      const lt = H.dataset.theme === "light", bm = lt ? .48 : 1;
+      matMain.emissiveIntensity = (.14 + Math.sin(t3 * 1.4) * .045) * bm;
+      matR2.emissiveIntensity = (.16 + Math.cos(t3 * 1.8) * .038) * bm;
+      matR3.emissiveIntensity = (.09 + Math.sin(t3 * 2.2) * .026) * bm;
+      scene.children.forEach(c => {
+        if (c.isPointLight) {
+          if (scene.children.indexOf(c) === 1) { c.position.set(Math.sin(t3 * .32) * 6, Math.cos(t3 * .22) * 5, 4); c.intensity = (lt ? 10 : 22) * (1 + Math.sin(t3 * .55) * .08); }
+          if (scene.children.indexOf(c) === 2) { c.position.set(Math.cos(t3 * .28) * -6, Math.sin(t3 * .42) * -4, 3); }
+        }
+      });
+      if (pts) { pts.rotation.y += .0012; pts.rotation.x = Math.sin(t3 * .25) * .1; }
+      camera.position.x += (-plx * .3 - camera.position.x) * .038;
+      camera.position.y += (-ply * .22 - camera.position.y) * .038;
+      camera.position.z += (tcz - camera.position.z) * .038;
+      camera.lookAt(tpx * .12, tpy * .09, 0);
+      renderer.render(scene, camera);
+    })();
+
+    document.body.classList.add("rdy");
+  </script>
+</body>
+
+</html>
